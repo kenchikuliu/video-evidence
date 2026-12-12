@@ -166,3 +166,7 @@ Important limits: the baseline was not Hypit's official hosted model; object ite
 ## License
 
 AGPL-3.0. The bundled YOLO11n ONNX model is also distributed under AGPL-3.0. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+## Open Source Security
+
+An application to the [Snyk Secure Developer Program](https://snyk.io/) is in progress for open-source security tooling.
